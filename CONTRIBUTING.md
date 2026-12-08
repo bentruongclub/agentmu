@@ -28,6 +28,7 @@ Node **20+** required.
 2. If you change permissions, journal, or exit codes — add/adjust a test  
 3. Update `CHANGELOG.md` under an Unreleased or next version note for user-visible changes  
 4. Do not commit `.env`, `sessions/*` data, `auth.json`, or real API keys  
+5. If you add or edit a pointer skill in `skills/`, `npm run check:pointers` passes (it reads the canonical READMEs, so it needs network)  
 
 ## What we especially want
 
