@@ -5,7 +5,7 @@ description: When the user asks to test a Cursor / Agent Plugin locally, prove a
 
 # Plugin Load Check
 
-Prove a Cursor Plugin or Agent Plugin loads locally: manifest + JSON + kebab-case name → Agent Plugin schema → referenced skills/rules/MCP files exist → `node --check` the stdio server → install as a real directory under `~/.cursor/plugins/local/<name>` → optional loader. Report each check as PASS / FAIL / SKIP, and say plainly that IDE reload and org policy can't be proven from a shell.
+Check that a Cursor Plugin or Agent Plugin is well-formed and installs as a real local directory: manifest + JSON + kebab-case name → Agent Plugin schema → referenced skills/rules/MCP files exist → `node --check` the stdio server → install as a real directory under `~/.cursor/plugins/local/<name>` → optional loader. Report each check as PASS / FAIL / SKIP, and say plainly that IDE reload and org policy can't be proven from a shell.
 
 ## When to use
 
